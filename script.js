@@ -14,6 +14,34 @@ const citas = [
   {
     texto: 'Dicen que no hablan las plantas, ni las fuentes, ni los pájaros…',
     autor: 'Rosalía de Castro'
+  },
+  {
+    texto: 'Poesía... eres tú.',
+    autor: 'Gustavo Adolfo Bécquer'
+  },
+  {
+    texto: 'Que toda la vida es sueño, y los sueños, sueños son.',
+    autor: 'Pedro Calderón de la Barca'
+  },
+  {
+    texto: 'Nada te turbe, nada te espante.',
+    autor: 'Teresa de Jesús'
+  },
+  {
+    texto: 'Érase un hombre a una nariz pegado…',
+    autor: 'Francisco de Quevedo'
+  },
+  {
+    texto: 'Esto es amor: quien lo probó lo sabe.',
+    autor: 'Lope de Vega'
+  },
+  {
+    texto: 'Que es mi barco mi tesoro…',
+    autor: 'José de Espronceda'
+  },
+  {
+    texto: 'Verde que te quiero verde.',
+    autor: 'Federico García Lorca'
   }
 ];
 
