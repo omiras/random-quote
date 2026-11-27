@@ -2,7 +2,7 @@
 
 Este ejercicio consiste en elegir una cita de un array de objetos al pulsar un botón y mostrar su texto y su autor en la página.
 
-Puedes ver [la demo original](https://js-beginners.github.io/random-quotes-project/) para hacerte una idea del comportamiento.
+Puedes ver [la demo original](https://omiras.github.io/random-quote/) para hacerte una idea del comportamiento.
 
 ## Qué incluye esta versión
 
